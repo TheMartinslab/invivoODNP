@@ -1,0 +1,91 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below and this repository."
+title: "invivoODNP: analysis code and data for in vivo Overhauser MRI at microtesla fields"
+type: software
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/TheMartinslab/invivoODNP"
+# doi: "10.5281/zenodo.TODO"   # add the Zenodo concept DOI after the first release
+authors:
+  # Code written by Kai Buckenmaier and Hui Dong; modified by Paul Fehling, Friedemann Bullinger, Asitan Rittinger and Matthias Rudolph; organised by Andre F. Martins.
+  - family-names: Buckenmaier
+    given-names: Kai
+    email: kai.buckenmaier@tuebingen.mpg.de
+    affiliation: "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+    orcid: "https://orcid.org/0000-0002-9676-443X"
+  - family-names: Dong
+    given-names: Hui
+    email: donghui@mail.sim.ac.cn
+    affiliation: "Shanghai Key Laboratory of Superconductor Integrated Circuit Technology, Shanghai Institute of Microsystem and Information Technology, Chinese Academy of Sciences, Shanghai, China"
+    orcid: "https://orcid.org/0000-0002-9352-5265"
+  - family-names: Fehling
+    given-names: Paul
+    affiliation: "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+    orcid: "https://orcid.org/0000-0002-7055-168X"
+  - family-names: Bullinger
+    given-names: Friedemann
+    affiliation: "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+  - family-names: Rittinger
+    given-names: Asitan
+    email: asitan.rittinger@tuebingen.mpg.de
+    affiliation: "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+  - family-names: Rudolph
+    given-names: Matthias
+    affiliation: "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+  - family-names: Martins
+    given-names: Andre F.
+    email: andre.martins@med.uni-tuebingen.de
+    affiliation: "Werner Siemens Imaging Center, Eberhard Karls University Tübingen, Germany"
+    orcid: "https://orcid.org/0000-0002-0171-0261"
+
+keywords:
+  - Overhauser dynamic nuclear polarization
+  - ultralow-field MRI
+  - SQUID
+  - trityl radical
+  - nitroxide
+  - T2 mapping
+preferred-citation:
+  type: article
+  title: "Continuous Overhauser hyperpolarization enables quantitative in vivo MRI at microtesla magnetic fields"
+  journal: "in submission"
+  year: 2027
+  # doi: "in submission"
+  authors:
+    - family-names: Buckenmaier
+      given-names: K.
+    - family-names: Beyerlein
+      given-names: M.
+    - family-names: Schäfer
+      given-names: F.
+    - family-names: Solomakha
+      given-names: G. A.
+    - family-names: Engelmann
+      given-names: J.
+    - family-names: Rittinger
+      given-names: A.
+    - family-names: Becher
+      given-names: J.
+    - family-names: Fehling
+      given-names: P.
+    - family-names: Kübler
+      given-names: L.
+    - family-names: Pohlmann
+      given-names: P.
+    - family-names: Pohmann
+      given-names: R.
+    - family-names: Povolni
+      given-names: P.
+    - family-names: Ren
+      given-names: X.
+    - family-names: Tao
+      given-names: Q.
+    - family-names: Gassensmith
+      given-names: J.
+    - family-names: Dong
+      given-names: H.
+    - family-names: Scheffler
+      given-names: K.
+    - family-names: Martins
+      given-names: A. F.

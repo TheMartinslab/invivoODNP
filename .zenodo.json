@@ -1,0 +1,50 @@
+{
+  "title": "invivoODNP: analysis code and data for in vivo Overhauser MRI at microtesla fields",
+  "description": "MATLAB analysis code and processed data for the article 'Continuous Overhauser hyperpolarization enables quantitative in vivo MRI at microtesla magnetic fields'. Includes the comparison of OXO71 and CP radicals, the redox stability experiments and the quantitative in vivo T2 analysis. See README.md for the mapping of scripts to figures.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Buckenmaier, Kai",
+      "affiliation": "Max Planck Institute for Biological Cybernetics, Tübingen, Germany",
+      "orcid": "0000-0002-9676-443X"
+    },
+    {
+      "name": "Dong, Hui",
+      "affiliation": "Shanghai Key Laboratory of Superconductor Integrated Circuit Technology, Shanghai Institute of Microsystem and Information Technology, Chinese Academy of Sciences, Shanghai, China",
+      "orcid": "0000-0002-9352-5265"
+    },
+    {
+      "name": "Fehling, Paul",
+      "affiliation": "Max Planck Institute for Biological Cybernetics, Tübingen, Germany",
+      "orcid": "0000-0002-7055-168X"
+    },
+    {
+      "name": "Bullinger, Friedemann",
+      "affiliation": "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+    },
+    {
+      "name": "Rittinger, Asitan",
+      "affiliation": "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+    },
+    {
+      "name": "Rudolph, Matthias",
+      "affiliation": "Max Planck Institute for Biological Cybernetics, Tübingen, Germany"
+    },
+    {
+      "name": "Martins, Andre F.",
+      "affiliation": "Werner Siemens Imaging Center, Eberhard Karls University Tübingen, Germany",
+      "orcid": "0000-0002-0171-0261"
+    }
+  ],
+  "keywords": [
+    "Overhauser dynamic nuclear polarization",
+    "ultralow-field MRI",
+    "SQUID",
+    "trityl radical",
+    "nitroxide",
+    "T2 mapping"
+  ],
+  "notes": "Code written by Kai Buckenmaier and Hui Dong; modified by Paul Fehling, Friedemann Bullinger, Asitan Rittinger and Matthias Rudolph; organised by Andre F. Martins."
+}

@@ -1,0 +1,15 @@
+# Outputs written by the analysis scripts
+results/
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
+*.mex*
+codegen/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
